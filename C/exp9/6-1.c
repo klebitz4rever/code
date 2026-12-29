@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-struct complex{
+struct complex {
     int real;
     int imag;
 };
